@@ -1,10 +1,11 @@
 ---
-title: "动态 KV Cache 优化：从筛选策略到可验证实验"
+title: "07｜动态 KV Cache：筛选策略与对照实验"
 published: 2026-12-28
 description: "用具体筛选例子与同预算对照定义 MiniMind 的推理优化方向，不预设优化结果。"
 image: "/assets/bluearchive/desktop/arona-2.webp"
 tags: ["MiniMind","KV Cache","推理优化","消融实验"]
-category: "MiniMind复试"
+category: "04 推理与缓存优化"
+priority: 7
 draft: false
 ---
 
@@ -45,3 +46,7 @@ draft: false
 先用一个具体的正确性问题说明改进动机，再展示实现的索引测试、与完整缓存的对齐记录、固定预算下的对照数据及失败案例。现阶段已形成练习用筛选示例与设计方案；真实模型优化、完整评测及性能结论尚未完成，不能写成已验证的成果。
 
 参考：[H₂O](https://arxiv.org/abs/2306.14048)、[StreamingLLM](https://arxiv.org/abs/2309.17453)、[MiniMind 源码](https://github.com/jingyaogong/minimind)。
+
+## 课程导航
+
+[上一课 · 06 KV Cache 与绝对位置](../minimind-kv-cache/) · [返回学习目录](../minimind-journey/)

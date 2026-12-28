@@ -1,10 +1,11 @@
 ---
-title: "MiniMind 推理笔记：KV Cache 与绝对位置"
+title: "06｜MiniMind 推理：KV Cache 与绝对位置"
 published: 2026-12-28
 description: "从自回归推理解释 KV Cache、持久内存与缓存裁剪后的 RoPE 位置陷阱。"
 image: "/assets/bluearchive/desktop/hoshino-3.webp"
 tags: ["MiniMind","Transformer","KV Cache","RoPE"]
-category: "MiniMind复试"
+category: "04 推理与缓存优化"
+priority: 6
 draft: false
 ---
 
@@ -35,3 +36,7 @@ GQA 通过让多个查询头共用 KV 头，降低了 K、V 的存储成本。�
 现有参考脚本 `kv_cache_check.py` 将上述例子写成纯 Python 构造数据自测，核对 256→64 后的计数及连续三步解码的边界关系。这证明的是示例算法逻辑，还需接入实际 MiniMind 前向流程，用逐步 logits 对齐、请求隔离与边界测试验证。
 
 参考：[MiniMind 模型源码](https://github.com/jingyaogong/minimind/blob/master/model/model_minimind.py)、[Attention Is All You Need](https://arxiv.org/abs/1706.03762)。
+
+## 课程导航
+
+[上一课 · 05 微型 GPT 与训练](../minimind-gpt-training/) · [返回学习目录](../minimind-journey/) · [下一课 · 07 动态缓存对照实验](../minimind-dynamic-cache/)

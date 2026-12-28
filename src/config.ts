@@ -269,6 +269,7 @@ export const navBarConfig: NavBarConfig = {
 	links: [
 		LinkPreset.Home,
 		LinkPreset.Archive,
+		{ name: "学习路线", url: "/posts/minimind-journey/", icon: "material-symbols:menu-book-outline" },
 		// 支持自定义导航栏链接，支持多级菜单
 		{
 			name: "链接",
@@ -445,8 +446,8 @@ export const announcementConfig: AnnouncementConfig = {
 	closable: true, // 允许用户关闭公告
 	link: {
 		enable: true, // 启用链接
-		text: "了解更多", // 链接文本
-		url: "/about/", // 链接 URL
+		text: "按顺序学习", // 链接文本
+		url: "/posts/minimind-journey/", // 链接 URL
 		external: false, // 内部链接
 	},
 };

@@ -3,6 +3,7 @@ import { i18n } from "@i18n/translation";
 import { initPostIdMap } from "@utils/permalink-utils";
 import { getCategoryUrl, getPostUrl } from "@utils/url-utils";
 import { type CollectionEntry, getCollection } from "astro:content";
+import { compareStudyOrder } from "./post-order";
 
 // // Retrieve posts and sort them by publication date
 async function getRawSortedPosts() {
@@ -19,25 +20,8 @@ async function getRawSortedPosts() {
 			return 1;
 		}
 
-		// 如果置顶状态相同，优先按 Priority 排序（数值越小越靠前）
-		if (a.data.pinned && b.data.pinned) {
-			const priorityA = a.data.priority;
-			const priorityB = b.data.priority;
-			if (priorityA !== undefined && priorityB !== undefined) {
-				if (priorityA !== priorityB) {
-					return priorityA - priorityB;
-				}
-			} else if (priorityA !== undefined) {
-				return -1;
-			} else if (priorityB !== undefined) {
-				return 1;
-			}
-		}
-
-		// 否则按发布日期排序
-		const dateA = new Date(a.data.published);
-		const dateB = new Date(b.data.published);
-		return dateA > dateB ? -1 : 1;
+		// 课程文章按明确的 priority 排序，普通文章仍按日期排序。
+		return compareStudyOrder(a, b);
 	});
 	return sorted;
 }

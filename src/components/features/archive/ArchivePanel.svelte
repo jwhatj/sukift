@@ -2,6 +2,7 @@
 	import I18nKey from "@i18n/i18nKey";
 	import { i18n } from "@i18n/translation";
 	import { onMount } from "svelte";
+	import { compareStudyOrder } from "../../../utils/post-order";
 
 	export let tags: string[];
 	export let categories: string[];
@@ -20,13 +21,15 @@
 			tags: string[];
 			category?: string;
 			published: Date;
+			priority?: number;
 			alias?: string;
 			permalink?: string; // 自定义固定链接
 		};
 	}
 
 	interface Group {
-		year: number;
+		key: string;
+		label: string;
 		posts: Post[];
 	}
 
@@ -65,60 +68,29 @@
 			filteredPosts = filteredPosts.filter((post) => !post.data.category);
 		}
 
-		// 按发布时间倒序排序，确保不受置顶影响
-		filteredPosts = filteredPosts
-			.slice()
-			.sort(
-				(a, b) =>
-					b.data.published.getTime() - a.data.published.getTime(),
-			);
-
-		const grouped = filteredPosts.reduce(
-			(acc, post) => {
-				const year = post.data.published.getFullYear();
-				if (!acc[year]) {
-					acc[year] = [];
-				}
-				acc[year].push(post);
-				return acc;
-			},
-			{} as Record<number, Post[]>,
-		);
-
-		const groupedPostsArray = Object.keys(grouped).map((yearStr) => ({
-			year: Number.parseInt(yearStr, 10),
-			posts: grouped[Number.parseInt(yearStr, 10)],
-		}));
-
-		groupedPostsArray.sort((a, b) => b.year - a.year);
-
-		groups = groupedPostsArray;
+		// 系列课程按章次分组并按学习顺序展示；普通文章依然按年份归档。
+		filteredPosts = filteredPosts.slice().sort(compareStudyOrder);
+		const grouped = new Map<string, Group>();
+		for (const post of filteredPosts) {
+			const isCourse = post.data.priority !== undefined && !!post.data.category;
+			const label = isCourse ? post.data.category! : String(post.data.published.getFullYear());
+			const key = (isCourse ? "course:" : "year:") + label;
+			if (!grouped.has(key)) grouped.set(key, { key, label, posts: [] });
+			grouped.get(key)!.posts.push(post);
+		}
+		groups = [...grouped.values()];
 	});
 </script>
 
 <div class="card-base px-8 py-6">
-	{#each groups as group}
+	{#each groups as group (group.key)}
 		<div>
-			<div class="flex flex-row w-full items-center h-[3.75rem]">
-				<div
-					class="w-[15%] md:w-[10%] transition text-2xl font-bold text-right text-75"
-				>
-					{group.year}
-				</div>
-				<div class="w-[15%] md:w-[10%]">
-					<div
-						class="h-3 w-3 bg-none rounded-full outline outline-[var(--primary)] mx-auto
-                  -outline-offset-[2px] z-50 outline-3"
-					></div>
-				</div>
-				<div class="w-[70%] md:w-[80%] transition text-left text-50">
-					{group.posts.length}
-					{i18n(
-						group.posts.length === 1
-							? I18nKey.postCount
-							: I18nKey.postsCount,
-					)}
-				</div>
+			<div class="flex flex-row flex-wrap w-full items-center gap-3 py-4 mt-1 text-left">
+				<span class="w-2 h-2 rounded-full bg-[var(--primary)]"></span>
+				<span class="text-lg font-bold text-75">{group.label}</span>
+				<span class="text-xs rounded-md px-2 py-1 bg-[var(--btn-regular-bg)] text-[var(--btn-content)]">
+					{group.posts.length}{i18n(group.posts.length === 1 ? I18nKey.postCount : I18nKey.postsCount)}
+				</span>
 			</div>
 
 			{#each group.posts as post}
@@ -134,7 +106,7 @@
 						<div
 							class="w-[15%] md:w-[10%] transition text-sm text-right text-50"
 						>
-							{formatDate(post.data.published)}
+							{post.data.priority !== undefined ? String(post.data.priority).padStart(2, "0") : formatDate(post.data.published)}
 						</div>
 
 						<!-- dot and line -->

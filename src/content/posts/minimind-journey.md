@@ -1,10 +1,11 @@
 ---
-title: "MiniMind 复试项目路线：从零读懂小型语言模型"
+title: "00｜MiniMind 复试学习路线：从零读懂小型语言模型"
 published: 2026-12-28
 description: "从基础练习到动态 KV Cache 优化，记录一条以可验证产物为目标的 MiniMind 学习路线。"
 image: "/assets/bluearchive/desktop/hoshino-3.webp"
 tags: ["MiniMind","复试","学习路线"]
-category: "MiniMind复试"
+category: "00 学习导航"
+priority: 0
 draft: false
 pinned: true
 ---
@@ -34,6 +35,21 @@ pinned: true
 
 现阶段准备了张量形状练习、线性回归参考实验，以及 KV Cache 的纯 Python 筛选和绝对位置自测。后者使用构造数据，尚不能代表真实模型推理结果。接下来先验证完整缓存基线，再引入淘汰策略；即使优化没有收益，也保留结果和反例，而不是预设结论。
 
-系列阅读：[张量基础](../minimind-tensor-basics/) · [梯度下降](../minimind-gradient-descent/) · [KV Cache](../minimind-kv-cache/) · [动态缓存实验](../minimind-dynamic-cache/)。
+## 系统学习目录
+
+建议从 00 开始，沿编号顺序阅读。每篇按「先理解 → 写最小练习 → 检查产物 → 口述」推进；日期只是文章发布日期，不能代表个人实际进度。
+
+| 课次 | 学习模块 | 本课验收 |
+| --- | --- | --- |
+| [00 · 学习路线](../minimind-journey/) | 学习导航 | 能讲清整个项目的目标与边界 |
+| [01 · 张量形状](../minimind-tensor-basics/) | 深度学习基础 | 手算矩阵乘法并核对形状 |
+| [02 · 梯度下降](../minimind-gradient-descent/) | 深度学习基础 | 解释损失曲线与学习率 |
+| [03 · Tokenizer 与 Embedding](../minimind-tokenizer/) | 文本与注意力 | 编码往返、标签只偏移一次 |
+| [04 · 因果注意力](../minimind-transformer-attention/) | 文本与注意力 | 检查未来权重为零和多头形状 |
+| [05 · 微型 GPT 与训练](../minimind-gpt-training/) | 模型结构与训练 | 跑通前向，核对预训练、SFT 标签 |
+| [06 · KV Cache 基线](../minimind-kv-cache/) | 推理与缓存优化 | 推导缓存大小、验证绝对位置 |
+| [07 · 动态缓存对照实验](../minimind-dynamic-cache/) | 推理与缓存优化 | 锁定预算和对照组，记录真实结果 |
+
+**复试前的最后验收：** 准备三分钟项目讲稿、一页结构图、一份可复现的对照数据和至少一个失败案例。只有实际运行并留有证据的内容才写成已验证。
 
 参考：[MiniMind 开源项目](https://github.com/jingyaogong/minimind)、[PyTorch 官方入门](https://pytorch.org/tutorials/beginner/basics/intro.html)、[动手学深度学习](https://zh.d2l.ai/)。

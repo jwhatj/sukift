@@ -22,15 +22,15 @@ export interface Project {
 export const projectsData: Project[] = [
 	{
 		id: "sukift",
-		title: "sukift",
+		title: "fentian",
 		description:
 			"A personal blog built with Astro, featuring i18n, dark mode, and responsive design.",
-		image: "/assets/projects/sukift.webp",
+		image: "/assets/bluearchive/desktop/arona-2.webp",
 		category: "web",
 		techStack: ["Astro", "TypeScript", "Tailwind CSS", "Svelte"],
 		status: "completed",
-		sourceCode: "https://github.com/fentian/sukift",
-		visitUrl: "https://sukift.example.com",
+		sourceCode: "https://github.com/jwhatj/sukift",
+		visitUrl: "https://jwhatj.github.io/sukift/",
 		startDate: "2026-04-01",
 		featured: true,
 		tags: ["Blog", "Theme", "Open Source"],

@@ -1,4 +1,4 @@
-# 关于 sukift
+# 关于 fentian
 
 这里是一间受到《蔚蓝档案》学院都市启发的个人研修笔记室，记录 MiniMind 大语言模型、深度学习基础、Transformer 与推理优化的学习和实验过程。
 
@@ -13,6 +13,6 @@
 
 ## 关于网站
 
-使用 Astro、Svelte 和 Tailwind CSS 构建，以 GitHub Pages 托管，保留原有轮播、波浪和页面动效。主题插画为基沃托斯学院氛围的 AI 生成同人风格作品，本网站不是《蔚蓝档案》官方站点，与游戏官方无关联。
+使用 Astro、Svelte 和 Tailwind CSS 构建，以 GitHub Pages 托管，保留原有轮播、波浪和页面动效。主题插画为星野与阿洛娜的 AI 生成单人同人风格作品，本网站不是《蔚蓝档案》官方站点，与游戏官方无关联。
 
 GitHub：[jwhatj](https://github.com/jwhatj)。

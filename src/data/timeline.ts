@@ -22,7 +22,7 @@ export const timelineData: TimelineItem[] = [
 	},
 	{
 		id: "sukift-blog-project",
-		title: "sukift Personal Blog Project",
+		title: "fentian Personal Blog Project",
 		description:
 			"A personal blog website developed using the Astro framework as a practical project for learning frontend technologies.",
 		type: "project",
@@ -37,7 +37,7 @@ export const timelineData: TimelineItem[] = [
 		links: [
 			{
 				name: "GitHub Repository",
-				url: "https://github.com/fentian/sukift",
+				url: "https://github.com/jwhatj/sukift",
 				type: "project",
 			},
 			{

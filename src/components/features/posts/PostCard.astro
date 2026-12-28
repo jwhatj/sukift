@@ -154,6 +154,7 @@ const { remarkPluginFrontmatter } = await render(entry);
 				</div>
 				<Image
 					src={image}
+					position={image.startsWith("/assets/bluearchive/desktop/") ? "right center" : "center"}
 					basePath={getFileDirFromPath(entry.filePath || "")}
 					alt="Cover Image of the Post"
 					class="w-full h-full"

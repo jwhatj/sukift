@@ -24,7 +24,7 @@ import { LinkPreset } from "./types/config";
 const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 const SITE_TIMEZONE = 8; //设置你的网站时区 from -12 to 12 default in UTC+8
 export const siteConfig: SiteConfig = {
-	title: "sukift",
+	title: "fentian",
 	subtitle: "基沃托斯 · MiniMind 研修手记",
 	siteURL: "https://jwhatj.github.io/sukift/", // 请替换为你的站点URL，以斜杠结尾
 	siteStartDate: "2026-04-29", // 站点开始运行日期，用于站点统计组件计算运行天数
@@ -55,11 +55,11 @@ export const siteConfig: SiteConfig = {
 		// 显示模式："text-icon" 显示图标+文本，"logo" 仅显示Logo
 		mode: "text-icon",
 		// 顶栏标题文本
-		text: "sukift",
+		text: "fentian",
 		// 顶栏标题图标路径，默认使用 public/assets/home/home.webp
-		icon: "assets/bluearchive/halo.svg",
+		icon: "assets/bluearchive/icon-arona.webp",
 		// 网站Logo图片路径
-		logo: "assets/bluearchive/halo.svg",
+		logo: "assets/bluearchive/icon-arona.webp",
 	},
 
 	// 页面自动缩放配置
@@ -125,16 +125,16 @@ export const siteConfig: SiteConfig = {
 		// 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
 		src: {
 			desktop: [
-				"/assets/bluearchive/desktop/1.webp",
-				"/assets/bluearchive/desktop/2.webp",
-				"/assets/bluearchive/desktop/3.webp",
-				"/assets/bluearchive/desktop/4.webp",
+				"/assets/bluearchive/desktop/hoshino-1.webp",
+				"/assets/bluearchive/desktop/arona-2.webp",
+				"/assets/bluearchive/desktop/hoshino-3.webp",
+				"/assets/bluearchive/desktop/arona-4.webp",
 			], // 桌面横幅图片
 			mobile: [
-				"/assets/bluearchive/mobile/1.webp",
-				"/assets/bluearchive/mobile/2.webp",
-				"/assets/bluearchive/mobile/3.webp",
-				"/assets/bluearchive/mobile/4.webp",
+				"/assets/bluearchive/mobile/hoshino-1.webp",
+				"/assets/bluearchive/mobile/arona-2.webp",
+				"/assets/bluearchive/mobile/hoshino-3.webp",
+				"/assets/bluearchive/mobile/arona-4.webp",
 			], // 移动横幅图片
 		}, // 使用本地横幅图片
 
@@ -164,7 +164,7 @@ export const siteConfig: SiteConfig = {
 			title: "基沃托斯研修日志", // 主页横幅主标题
 
 			subtitle: [
-				"欢迎来到 sukift · 研修室",
+				"欢迎来到 fentian · 研修室",
 				"MiniMind / Transformer / KV Cache",
 				"每天一个小实验，向目标前进",
 			],
@@ -199,7 +199,7 @@ export const siteConfig: SiteConfig = {
 	showCoverInContent: true, // 在文章内容页显示文章封面
 	generateOgImages: false, // 启用生成OpenGraph图片功能,注意开启后要渲染很长时间，不建议本地调试的时候开启
 	favicon: [
-		{ src: "/assets/bluearchive/halo.svg", sizes: "any" },
+		{ src: "/assets/bluearchive/icon-arona.png", sizes: "any" },
 		// 留空以使用默认 favicon
 		// {
 		//   src: '/favicon/icon.png',    // 图标文件路径
@@ -243,16 +243,16 @@ export const siteConfig: SiteConfig = {
 export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 	src: {
 		desktop: [
-			"/assets/bluearchive/desktop/1.webp",
-			"/assets/bluearchive/desktop/2.webp",
-			"/assets/bluearchive/desktop/3.webp",
-			"/assets/bluearchive/desktop/4.webp",
+			"/assets/bluearchive/desktop/hoshino-1.webp",
+			"/assets/bluearchive/desktop/arona-2.webp",
+			"/assets/bluearchive/desktop/hoshino-3.webp",
+			"/assets/bluearchive/desktop/arona-4.webp",
 		], // 桌面横幅图片
 		mobile: [
-			"/assets/bluearchive/mobile/1.webp",
-			"/assets/bluearchive/mobile/2.webp",
-			"/assets/bluearchive/mobile/3.webp",
-			"/assets/bluearchive/mobile/4.webp",
+			"/assets/bluearchive/mobile/hoshino-1.webp",
+			"/assets/bluearchive/mobile/arona-2.webp",
+			"/assets/bluearchive/mobile/hoshino-3.webp",
+			"/assets/bluearchive/mobile/arona-4.webp",
 		], // 移动横幅图片
 	}, // 使用本地横幅图片
 	position: "center", // 壁纸位置，等同于 object-position
@@ -354,8 +354,8 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "/assets/bluearchive/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "sukift · 研修室",
+	avatar: "/assets/bluearchive/avatar-hoshino.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
+	name: "fentian · 研修室",
 	bio: "MiniMind 复试学习记录 · 基沃托斯同人主题",
 	typewriter: {
 		enable: true, // 启用个人简介打字机效果
@@ -642,7 +642,7 @@ export const pioConfig: import("./types/config").PioConfig = {
 	mode: "draggable", // 默认为可拖拽模式
 	hiddenOnMobile: true, // 默认在移动设备上隐藏
 	dialog: {
-		welcome: "Welcome to sukift!", // 欢迎词
+		welcome: "Welcome to fentian!", // 欢迎词
 		touch: [
 			"What are you doing?",
 			"Stop touching me!",
@@ -652,7 +652,7 @@ export const pioConfig: import("./types/config").PioConfig = {
 		home: "Click here to go back to homepage!", // 首页提示
 		skin: ["Want to see my new outfit?", "The new outfit looks great~"], // 换装提示
 		close: "QWQ See you next time~", // 关闭提示
-		link: "https://github.com/fentian/sukift", // 关于链接
+		link: "https://github.com/jwhatj/sukift", // 关于链接
 	},
 };
 

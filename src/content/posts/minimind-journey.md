@@ -2,7 +2,7 @@
 title: "MiniMind 复试项目路线：从零读懂小型语言模型"
 published: 2026-12-28
 description: "从基础练习到动态 KV Cache 优化，记录一条以可验证产物为目标的 MiniMind 学习路线。"
-image: "/assets/bluearchive/desktop/3.webp"
+image: "/assets/bluearchive/desktop/hoshino-3.webp"
 tags: ["MiniMind","复试","学习路线"]
 category: "MiniMind复试"
 draft: false

@@ -25,7 +25,7 @@ const SITE_LANG = "zh_CN"; // 语言代码，例如：'en', 'zh_CN', 'ja' 等。
 const SITE_TIMEZONE = 8; //设置你的网站时区 from -12 to 12 default in UTC+8
 export const siteConfig: SiteConfig = {
 	title: "sukift",
-	subtitle: "记录学习与生活的个人博客",
+	subtitle: "基沃托斯 · MiniMind 研修手记",
 	siteURL: "https://jwhatj.github.io/sukift/", // 请替换为你的站点URL，以斜杠结尾
 	siteStartDate: "2026-04-29", // 站点开始运行日期，用于站点统计组件计算运行天数
 
@@ -34,7 +34,7 @@ export const siteConfig: SiteConfig = {
 	lang: SITE_LANG,
 
 	themeColor: {
-		hue: 240, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
+		hue: 215, // 主题色的默认色相，范围从 0 到 360。例如：红色：0，青色：200，蓝绿色：250，粉色：345
 		fixed: false, // 对访问者隐藏主题色选择器
 	},
 
@@ -57,9 +57,9 @@ export const siteConfig: SiteConfig = {
 		// 顶栏标题文本
 		text: "sukift",
 		// 顶栏标题图标路径，默认使用 public/assets/home/home.webp
-		icon: "assets/home/home.webp",
+		icon: "assets/bluearchive/halo.svg",
 		// 网站Logo图片路径
-		logo: "assets/home/default-logo.webp",
+		logo: "assets/bluearchive/halo.svg",
 	},
 
 	// 页面自动缩放配置
@@ -125,16 +125,16 @@ export const siteConfig: SiteConfig = {
 		// 支持单张图片或图片数组，当数组长度 > 1 时自动启用轮播
 		src: {
 			desktop: [
-				"/assets/desktop-banner/1.webp",
-				"/assets/desktop-banner/2.webp",
-				"/assets/desktop-banner/3.webp",
-				"/assets/desktop-banner/4.webp",
+				"/assets/bluearchive/desktop/1.webp",
+				"/assets/bluearchive/desktop/2.webp",
+				"/assets/bluearchive/desktop/3.webp",
+				"/assets/bluearchive/desktop/4.webp",
 			], // 桌面横幅图片
 			mobile: [
-				"/assets/mobile-banner/1.webp",
-				"/assets/mobile-banner/2.webp",
-				"/assets/mobile-banner/3.webp",
-				"/assets/mobile-banner/4.webp",
+				"/assets/bluearchive/mobile/1.webp",
+				"/assets/bluearchive/mobile/2.webp",
+				"/assets/bluearchive/mobile/3.webp",
+				"/assets/bluearchive/mobile/4.webp",
 			], // 移动横幅图片
 		}, // 使用本地横幅图片
 
@@ -161,12 +161,12 @@ export const siteConfig: SiteConfig = {
 
 		homeText: {
 			enable: true, // 在主页显示自定义文本
-			title: "欢迎来到我的博客", // 主页横幅主标题
+			title: "基沃托斯研修日志", // 主页横幅主标题
 
 			subtitle: [
-				"欢迎来到 sukift",
-				"记录学习，分享生活",
-				"行以致远，学无止境",
+				"欢迎来到 sukift · 研修室",
+				"MiniMind / Transformer / KV Cache",
+				"每天一个小实验，向目标前进",
 			],
 			typewriter: {
 				enable: true, // 启用副标题打字机效果
@@ -199,6 +199,7 @@ export const siteConfig: SiteConfig = {
 	showCoverInContent: true, // 在文章内容页显示文章封面
 	generateOgImages: false, // 启用生成OpenGraph图片功能,注意开启后要渲染很长时间，不建议本地调试的时候开启
 	favicon: [
+		{ src: "/assets/bluearchive/halo.svg", sizes: "any" },
 		// 留空以使用默认 favicon
 		// {
 		//   src: '/favicon/icon.png',    // 图标文件路径
@@ -242,16 +243,16 @@ export const siteConfig: SiteConfig = {
 export const fullscreenWallpaperConfig: FullscreenWallpaperConfig = {
 	src: {
 		desktop: [
-			"/assets/desktop-banner/1.webp",
-			"/assets/desktop-banner/2.webp",
-			"/assets/desktop-banner/3.webp",
-			"/assets/desktop-banner/4.webp",
+			"/assets/bluearchive/desktop/1.webp",
+			"/assets/bluearchive/desktop/2.webp",
+			"/assets/bluearchive/desktop/3.webp",
+			"/assets/bluearchive/desktop/4.webp",
 		], // 桌面横幅图片
 		mobile: [
-			"/assets/mobile-banner/1.webp",
-			"/assets/mobile-banner/2.webp",
-			"/assets/mobile-banner/3.webp",
-			"/assets/mobile-banner/4.webp",
+			"/assets/bluearchive/mobile/1.webp",
+			"/assets/bluearchive/mobile/2.webp",
+			"/assets/bluearchive/mobile/3.webp",
+			"/assets/bluearchive/mobile/4.webp",
 		], // 移动横幅图片
 	}, // 使用本地横幅图片
 	position: "center", // 壁纸位置，等同于 object-position
@@ -353,9 +354,9 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
-	name: "博客作者",
-	bio: "这是我的个人博客",
+	avatar: "/assets/bluearchive/avatar.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录
+	name: "sukift · 研修室",
+	bio: "MiniMind 复试学习记录 · 基沃托斯同人主题",
 	typewriter: {
 		enable: true, // 启用个人简介打字机效果
 		speed: 80, // 打字速度（毫秒）
@@ -440,7 +441,7 @@ export const shareConfig: ShareConfig = {
 
 export const announcementConfig: AnnouncementConfig = {
 	title: "", // 公告标题，填空使用i18n字符串Key.announcement
-	content: "欢迎来到我的博客！这是一条示例公告", // 公告内容
+	content: "STUDY LOG / 研修档案：从张量到动态 KV Cache，记录每次可以复现的实验。", // 公告内容
 	closable: true, // 允许用户关闭公告
 	link: {
 		enable: true, // 启用链接

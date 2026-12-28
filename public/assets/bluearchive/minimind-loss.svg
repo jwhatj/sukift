@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="464" viewBox="0 0 850 464">
+<rect width="850" height="464" fill="#f9fbfe"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#18334b">
+<text x="52" y="48" font-size="24" font-weight="bold">学习率如何影响均方误差？</text>
+<text x="52" y="78" font-size="15">纵轴为对数刻度，数据与初始参数相同</text>
+<path d="M96 374.0H796" stroke="#dfe7ee"/>
+<text x="84" y="379.0" font-size="13" text-anchor="end">0.001</text>
+<path d="M96 346.0H796" stroke="#dfe7ee"/>
+<text x="84" y="351.0" font-size="13" text-anchor="end">0.01</text>
+<path d="M96 318.0H796" stroke="#dfe7ee"/>
+<text x="84" y="323.0" font-size="13" text-anchor="end">0.1</text>
+<path d="M96 290.0H796" stroke="#dfe7ee"/>
+<text x="84" y="295.0" font-size="13" text-anchor="end">1</text>
+<path d="M96 262.0H796" stroke="#dfe7ee"/>
+<text x="84" y="267.0" font-size="13" text-anchor="end">10</text>
+<path d="M96 234.0H796" stroke="#dfe7ee"/>
+<text x="84" y="239.0" font-size="13" text-anchor="end">100</text>
+<path d="M96 206.0H796" stroke="#dfe7ee"/>
+<text x="84" y="211.0" font-size="13" text-anchor="end">1000</text>
+<path d="M96 178.0H796" stroke="#dfe7ee"/>
+<text x="84" y="183.0" font-size="13" text-anchor="end">10000</text>
+<path d="M96 150.0H796" stroke="#dfe7ee"/>
+<text x="84" y="155.0" font-size="13" text-anchor="end">100000</text>
+<path d="M96 122.0H796" stroke="#dfe7ee"/>
+<text x="84" y="127.0" font-size="13" text-anchor="end">1e+06</text>
+<text x="96" y="400" text-anchor="middle" font-size="14">0</text>
+<text x="166" y="400" text-anchor="middle" font-size="14">10</text>
+<text x="236" y="400" text-anchor="middle" font-size="14">20</text>
+<text x="306" y="400" text-anchor="middle" font-size="14">30</text>
+<text x="376" y="400" text-anchor="middle" font-size="14">40</text>
+<text x="446" y="400" text-anchor="middle" font-size="14">50</text>
+<text x="516" y="400" text-anchor="middle" font-size="14">60</text>
+<text x="586" y="400" text-anchor="middle" font-size="14">70</text>
+<text x="656" y="400" text-anchor="middle" font-size="14">80</text>
+<text x="726" y="400" text-anchor="middle" font-size="14">90</text>
+<text x="796" y="400" text-anchor="middle" font-size="14">100</text>
+<text x="446" y="436" font-size="15" text-anchor="middle">参数更新次数</text>
+<polyline points="96,261.49 103,266.35 110,271.04 117,275.54 124,279.81 131,283.82 138,287.55 145,290.99 152,294.16 159,297.05 166,299.70 173,302.15 180,304.41 187,306.54 194,308.54 201,310.45 208,312.28 215,314.05 222,315.76 229,317.44 236,319.08 243,320.68 250,322.25 257,323.79 264,325.29 271,326.77 278,328.21 285,329.61 292,330.97 299,332.28 306,333.56 313,334.78 320,335.95 327,337.07 334,338.13 341,339.13 348,340.08 355,340.96 362,341.79 369,342.55 376,343.26 383,343.91 390,344.50 397,345.04 404,345.52 411,345.96 418,346.36 425,346.71 432,347.03 439,347.31 446,347.56 453,347.79 460,347.98 467,348.15 474,348.31 481,348.44 488,348.56 495,348.66 502,348.75 509,348.83 516,348.90 523,348.96 530,349.01 537,349.06 544,349.10 551,349.13 558,349.16 565,349.19 572,349.21 579,349.23 586,349.25 593,349.26 600,349.27 607,349.29 614,349.30 621,349.30 628,349.31 635,349.32 642,349.32 649,349.33 656,349.33 663,349.34 670,349.34 677,349.34 684,349.35 691,349.35 698,349.35 705,349.35 712,349.35 719,349.35 726,349.35 733,349.36 740,349.36 747,349.36 754,349.36 761,349.36 768,349.36 775,349.36 782,349.36 789,349.36 796,349.36" fill="none" stroke="#00776f" stroke-width="3.5"/>
+<circle cx="796" cy="349.36015748328066" r="5" fill="#00776f"/>
+<text x="455" y="50" font-size="17" fill="#00776f" font-weight="bold">学习率 0.1 · 100 步</text>
+<polyline points="96,261.49 103,255.01 110,246.86 117,238.68 124,230.50 131,222.32 138,214.13 145,205.95 152,197.77 159,189.59 166,181.40 173,173.22 180,165.04 187,156.85 194,148.67 201,140.49" fill="none" stroke="#c94e25" stroke-width="3.5"/>
+<circle cx="201" cy="140.4864988196362" r="5" fill="#c94e25"/>
+<text x="640" y="50" font-size="17" fill="#c94e25" font-weight="bold">学习率 1.2 · 15 步</text>
+</g></svg>

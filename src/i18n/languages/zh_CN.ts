@@ -58,7 +58,7 @@ export const zh_CN: Translation = {
 	[Key.publishedAt]: "发布于",
 	[Key.license]: "许可协议",
 	[Key.anime]: "追番",
-	[Key.diary]: "日记",
+	[Key.diary]: "研修日志",
 
 	// 番剧页面
 	[Key.animeTitle]: "我的追番记录",
@@ -81,11 +81,11 @@ export const zh_CN: Translation = {
 		"请在 src/config.ts 文件中设置您的 Bangumi userId",
 
 	// 短文页面
-	[Key.diarySubtitle]: "随时随地，分享生活",
+	[Key.diarySubtitle]: "记录公开的学习与项目进展",
 	[Key.diaryNoResults]: "没有匹配的日记",
-	[Key.diaryCount]: "条日记",
+	[Key.diaryCount]: "条记录",
 
-	[Key.diaryTips]: "只展示最近30条日记",
+	[Key.diaryTips]: "只展示最近30条研修记录",
 	[Key.diaryMinutesAgo]: "分钟前",
 	[Key.diaryHoursAgo]: "小时前",
 	[Key.diaryDaysAgo]: "天前",
@@ -121,8 +121,8 @@ export const zh_CN: Translation = {
 	[Key.unknownArtist]: "未知艺术家",
 
 	// 相册页面
-	[Key.albums]: "相册",
-	[Key.albumsSubtitle]: "记录生活中的美好瞬间",
+	[Key.albums]: "主题插画",
+	[Key.albumsSubtitle]: "本站定制的星野与阿洛娜单人插画（AI 生成同人）",
 	[Key.albumsEmpty]: "暂无内容",
 	[Key.albumsEmptyDesc]: "还没有创建任何相册，快去添加一些美好的回忆吧！",
 	[Key.albumsBackToList]: "返回相册",

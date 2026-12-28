@@ -2,7 +2,7 @@
 title: "06｜MiniMind 推理：KV Cache 与绝对位置"
 published: 2026-12-28
 description: "从自回归推理解释 KV Cache、持久内存与缓存裁剪后的 RoPE 位置陷阱。"
-image: "/assets/bluearchive/desktop/hoshino-3.webp"
+image: "/assets/bluearchive/course-covers/lesson-06.webp"
 tags: ["MiniMind","Transformer","KV Cache","RoPE"]
 category: "04 推理与缓存优化"
 priority: 6

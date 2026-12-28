@@ -2,7 +2,7 @@
 title: "03｜Tokenizer、Embedding 与标签对齐"
 published: 2026-12-28
 description: "从文本编码到下一个 token 的预测，核对输入、标签、词向量和 logits 的维度。"
-image: "/assets/bluearchive/desktop/arona-2.webp"
+image: "/assets/bluearchive/course-covers/lesson-03.webp"
 tags: ["MiniMind","Tokenizer","Embedding"]
 category: "02 文本与注意力"
 priority: 3

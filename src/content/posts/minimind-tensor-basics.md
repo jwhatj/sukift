@@ -2,7 +2,7 @@
 title: "01｜从张量形状开始理解 MiniMind"
 published: 2026-12-28
 description: "用可手算的数据追踪矩阵乘法、批次和特征维度，为注意力机制的源码阅读打基础。"
-image: "/assets/bluearchive/desktop/hoshino-1.webp"
+image: "/assets/bluearchive/course-covers/lesson-01.webp"
 tags: ["MiniMind","PyTorch","张量"]
 category: "01 深度学习基础"
 priority: 1

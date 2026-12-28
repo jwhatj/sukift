@@ -8,6 +8,7 @@ import I18nKey from "../../../i18n/i18nKey";
 import { i18n } from "../../../i18n/translation";
 import type { AlbumGroup, Photo } from "../../../types/album";
 import { scanAlbums } from "../../../utils/album-scanner";
+import { url } from "../../../utils/url-utils";
 
 if (!siteConfig.featurePages.albums) {
 	return Astro.redirect("/404/");
@@ -59,7 +60,7 @@ if (!album) {
 
 					{/* Back button */}
 					<a
-						href="/albums/"
+						href={url("/albums/")}
 						class="absolute top-4 left-4 inline-flex items-center gap-1.5 text-sm text-white/90 hover:text-white bg-black/30 hover:bg-black/50 backdrop-blur-sm px-3 py-1.5 rounded-lg transition-colors"
 					>
 						<Icon
@@ -121,7 +122,7 @@ if (!album) {
 			) : (
 				<div class="card-base px-6 py-4">
 					<a
-						href="/albums/"
+						href={url("/albums/")}
 						class="inline-flex items-center gap-1 text-sm text-(--primary) hover:underline mb-3"
 					>
 						<Icon

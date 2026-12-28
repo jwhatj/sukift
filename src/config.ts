@@ -40,14 +40,14 @@ export const siteConfig: SiteConfig = {
 
 	// 特色页面开关配置（关闭未使用的页面有助于提升 SEO，关闭后请记得在 navbarConfig 中移除对应链接）
 	featurePages: {
-		anime: true, // 番剧页面开关
+		anime: false, // 番剧页面开关
 		diary: true, // 日记页面开关
-		friends: true, // 友链页面开关
+		friends: false, // 友链页面开关
 		projects: true, // 项目页面开关
-		skills: true, // 技能页面开关
+		skills: false, // 技能页面开关
 		timeline: true, // 时间线页面开关
 		albums: true, // 相册页面开关
-		devices: true, // 设备页面开关
+		devices: false, // 设备页面开关
 	},
 
 	// 顶栏标题配置
@@ -196,7 +196,7 @@ export const siteConfig: SiteConfig = {
 		depth: 2, // 目录深度，1-6，1 表示只显示 h1 标题，2 表示显示 h1 和 h2 标题，依此类推
 		useJapaneseBadge: true, // 使用日语假名标记（あいうえお...）代替数字，开启后会将 1、2、3... 改为 あ、い、う...
 	},
-	showCoverInContent: true, // 在文章内容页显示文章封面
+	showCoverInContent: false, // 在文章内容页显示文章封面
 	generateOgImages: false, // 启用生成OpenGraph图片功能,注意开启后要渲染很长时间，不建议本地调试的时候开启
 	favicon: [
 		{ src: "/assets/bluearchive/icon-arona.png", sizes: "any" },
@@ -270,89 +270,22 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Home,
 		LinkPreset.Archive,
 		{ name: "学习路线", url: "/posts/minimind-journey/", icon: "material-symbols:menu-book-outline" },
-		// 支持自定义导航栏链接，支持多级菜单
-		{
-			name: "链接",
-			url: "/links/",
-			icon: "material-symbols:link",
-			children: [
-				{
-					name: "GitHub",
-					url: "https://github.com/jwhatj",
-					external: true,
-					icon: "fa7-brands:github",
-				},
-			],
-		},
 		{
 			name: "我的",
-			url: "/content/",
+			url: "/diary/",
 			icon: "material-symbols:person",
 			children: [
-				{
-					name: "番剧",
-					url: "/anime/",
-					icon: "material-symbols:movie",
-				},
-				{
-					name: "日记",
-					url: "/diary/",
-					icon: "material-symbols:book",
-				},
-				{
-					name: "相册",
-					url: "/albums/",
-					icon: "material-symbols:photo-library",
-				},
-				{
-					name: "设备",
-					url: "/devices/",
-					icon: "material-symbols:devices",
-					external: false,
-				},
+				{ name: "研修日志", url: "/diary/", icon: "material-symbols:book" },
+				{ name: "我的项目", url: "/projects/", icon: "material-symbols:work" },
+				{ name: "学习时间线", url: "/timeline/", icon: "material-symbols:timeline" },
+				{ name: "主题插画", url: "/albums/", icon: "material-symbols:photo-library" }
 			],
 		},
-		{
-			name: "关于",
-			url: "/content/",
-			icon: "material-symbols:info",
-			children: [
-				{
-					name: "About",
-					url: "/about/",
-					icon: "material-symbols:person",
-				},
-				{
-					name: "友链",
-					url: "/friends/",
-					icon: "material-symbols:group",
-				},
-			],
-		},
-		{
-			name: "其他",
-			url: "#",
-			icon: "material-symbols:more-horiz",
-			children: [
-				{
-					name: "项目",
-					url: "/projects/",
-					icon: "material-symbols:work",
-				},
-				{
-					name: "技能",
-					url: "/skills/",
-					icon: "material-symbols:psychology",
-				},
-				{
-					name: "时间线",
-					url: "/timeline/",
-					icon: "material-symbols:timeline",
-				},
-			],
-		},
+		{ name: "关于我", url: "/about/", icon: "material-symbols:info" },
+		{ name: "GitHub", url: "https://github.com/jwhatj", external: true, icon: "fa7-brands:github" },
 	],
 };
+
 
 export const profileConfig: ProfileConfig = {
 	avatar: "/assets/bluearchive/avatar-hoshino.webp", // 相对于 /src 目录。如果以 '/' 开头，则相对于 /public 目录

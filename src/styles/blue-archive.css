@@ -81,3 +81,108 @@ body:not(.wallpaper-transparent) {
     line-height: 1.3 !important;
   }
 }
+
+/* Fentian: unify the page canvas, waves, and cards in both modes.
+   Prevent stray styles from the standalone admin page affecting the blog. */
+html:root {
+  --ba-body-text: #26384b;
+}
+html:root.dark {
+  color-scheme: dark;
+  --page-bg: #101a2b;
+  --card-bg: #1b2a40;
+  --float-panel-bg: #19283c;
+  --card-bg-transparent: rgba(23, 38, 60, .88);
+  --primary: #77d0f5;
+  --btn-content: #b6e2f8;
+  --btn-regular-bg: #243f58;
+  --btn-regular-bg-hover: #2e516e;
+  --btn-regular-bg-active: #365d7a;
+  --line-divider: rgba(155, 193, 228, .19);
+  --line-color: rgba(155, 193, 228, .2);
+  --content-meta: rgba(218, 234, 249, .76);
+  --ba-body-text: #e2ecf8;
+  --ba-border: rgba(113, 167, 217, .22);
+  --ba-grid: rgba(107, 170, 227, .055);
+}
+html:root body:not(.wallpaper-transparent) {
+  background-color: var(--page-bg) !important;
+  color: var(--ba-body-text) !important;
+}
+html:root body.wallpaper-transparent {
+  background-color: transparent !important;
+  color: var(--ba-body-text) !important;
+}
+html:root.dark body.wallpaper-transparent {
+  --card-bg-transparent: rgba(23, 38, 60, .88);
+}
+html.dark .category-pill[data-active] {
+  color: #11233a !important;
+}
+html.dark #banner-carousel img,
+html.dark #banner-single-container img {
+  filter: brightness(.79) saturate(.9);
+}
+html.dark #banner-wrapper .banner-text-overlay {
+  background: linear-gradient(0deg, rgba(10, 22, 42, .28) 0%, transparent 70%) !important;
+}
+html:not(.dark) #banner-wrapper .banner-text-overlay {
+  background: transparent !important;
+}
+html.dark #banner-wrapper .banner-text-overlay > div {
+  background: linear-gradient(115deg, rgba(11, 25, 46, .86), rgba(28, 58, 93, .58));
+  border-color: rgba(128, 202, 238, .5);
+  border-left-color: #74ccf2;
+}
+html.dark #navbar[data-is-home="true"]:not(.scrolled) > div:not(.absolute) {
+  background: rgba(15, 27, 45, .55) !important;
+  backdrop-filter: blur(10px);
+  border-radius: var(--nav-radius, 12px);
+}
+html.dark #navbar :is(.dropdown-content, #display-setting, #search-panel, #nav-menu-panel) {
+  background: var(--float-panel-bg) !important;
+}
+.course-cover {
+  background: #dceefa;
+  border: 1px solid var(--ba-border);
+}
+html.dark .course-cover {
+  background: #22364e;
+}
+html.dark .course-cover img {
+  filter: brightness(.91) saturate(.93);
+}
+.course-cover img {
+  object-fit: cover;
+  object-position: center center !important;
+}
+@media (max-width: 767px) {
+  .course-cover {
+    aspect-ratio: 16 / 9;
+    max-height: none !important;
+  }
+  html.dark #banner-carousel img,
+  html.dark #banner-single-container img {
+    filter: brightness(.87) saturate(.92);
+  }
+}
+
+/* Keep the existing animated banner on inner pages, but frame the character
+   rather than showing only the lower half of the tall homepage banner. */
+@media (min-width: 1280px) {
+  body.enable-banner:not(.lg\:is-home) #banner-wrapper {
+    top: 0 !important;
+    height: var(--banner-height, 35vh) !important;
+  }
+  body.enable-banner:not(.lg\:is-home) #banner,
+  body.enable-banner:not(.lg\:is-home) #banner-carousel,
+  body.enable-banner:not(.lg\:is-home) #banner-single-container {
+    height: 100% !important;
+  }
+  body.enable-banner:not(.lg\:is-home) #banner {
+    transform: translateY(0) !important;
+  }
+  body.enable-banner:not(.lg\:is-home) #banner-wrapper img {
+    object-position: center 38% !important;
+  }
+}

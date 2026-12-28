@@ -2,7 +2,7 @@
 title: "02｜手写梯度下降：训练模型究竟发生了什么"
 published: 2026-12-28
 description: "使用纯 Python 线性回归参考实验观察合适学习率收敛、过大学习率发散的过程。"
-image: "/assets/bluearchive/desktop/arona-4.webp"
+image: "/assets/bluearchive/course-covers/lesson-02.webp"
 tags: ["MiniMind","深度学习","梯度下降","实验"]
 category: "01 深度学习基础"
 priority: 2

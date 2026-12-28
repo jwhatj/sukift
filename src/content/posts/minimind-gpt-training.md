@@ -2,7 +2,7 @@
 title: "05｜微型 GPT 和 MiniMind 训练链路"
 published: 2026-12-28
 description: "从两层 GPT 的最小实验出发，理解前向、交叉熵、梯度更新、预训练与 SFT。"
-image: "/assets/bluearchive/desktop/arona-4.webp"
+image: "/assets/bluearchive/course-covers/lesson-05.webp"
 tags: ["MiniMind","GPT","训练","SFT"]
 category: "03 模型结构与训练"
 priority: 5

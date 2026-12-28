@@ -11,14 +11,13 @@ export interface DiaryItem {
 	tags?: string[];
 }
 
-// 示例日记数据
+// 站点公开更新记录
 const diaryData: DiaryItem[] = [
 	{
 		id: 1,
-		content:
-			"The falling speed of cherry blossoms is five centimeters per second!",
-		date: "2025-01-15T10:30:00Z",
-		images: ["/images/diary/sakura.jpg", "/images/diary/1.webp"],
+		content: "个人博客已通过 GitHub Pages 公开部署，保留页面动效。技术文章改为 MiniMind 复试学习笔记，围绕张量、梯度下降、Transformer 与 KV Cache 逐步整理。",
+		date: "2026-12-28",
+		tags: ["博客", "MiniMind"],
 	},
 ];
 

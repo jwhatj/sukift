@@ -2,7 +2,7 @@
 title: "04｜从 Q、K、V 到 Transformer 因果注意力"
 published: 2026-12-28
 description: "手算缩放点积注意力，验证因果掩码和多头形状，为完整 KV Cache 建立基础。"
-image: "/assets/bluearchive/desktop/hoshino-1.webp"
+image: "/assets/bluearchive/course-covers/lesson-04.webp"
 tags: ["MiniMind","Transformer","Attention","RoPE"]
 category: "02 文本与注意力"
 priority: 4

@@ -2,7 +2,7 @@
 title: "07｜动态 KV Cache：筛选策略与对照实验"
 published: 2026-12-28
 description: "用具体筛选例子与同预算对照定义 MiniMind 的推理优化方向，不预设优化结果。"
-image: "/assets/bluearchive/desktop/arona-2.webp"
+image: "/assets/bluearchive/course-covers/lesson-07.webp"
 tags: ["MiniMind","KV Cache","推理优化","消融实验"]
 category: "04 推理与缓存优化"
 priority: 7

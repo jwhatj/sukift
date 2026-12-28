@@ -1,0 +1,173 @@
+{
+  "mode": "external",
+  "hidden": false,
+  "title": "fentian · 研修插画集",
+  "description": "本站的星野与阿洛娜主题横幅、技术课程封面；定制 AI 生成同人插画，不是个人照片。",
+  "date": "2026-12-28",
+  "tags": [
+    "星野",
+    "阿洛娜",
+    "MiniMind"
+  ],
+  "layout": "grid",
+  "columns": 3,
+  "cover": "/sukift/assets/bluearchive/desktop/hoshino-1.webp",
+  "photos": [
+    {
+      "id": "wallpaper-1",
+      "src": "/sukift/assets/bluearchive/desktop/hoshino-1.webp",
+      "title": "晴日研修",
+      "alt": "星野单人主题插画",
+      "description": "fentian 博客定制的 AI 生成同人主题图",
+      "tags": [
+        "星野",
+        "横幅"
+      ],
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "wallpaper-2",
+      "src": "/sukift/assets/bluearchive/desktop/arona-2.webp",
+      "title": "蔚蓝教室",
+      "alt": "阿洛娜单人主题插画",
+      "description": "fentian 博客定制的 AI 生成同人主题图",
+      "tags": [
+        "阿洛娜",
+        "横幅"
+      ],
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "wallpaper-3",
+      "src": "/sukift/assets/bluearchive/desktop/hoshino-3.webp",
+      "title": "黄昏笔记",
+      "alt": "星野单人主题插画",
+      "description": "fentian 博客定制的 AI 生成同人主题图",
+      "tags": [
+        "星野",
+        "横幅"
+      ],
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "wallpaper-4",
+      "src": "/sukift/assets/bluearchive/desktop/arona-4.webp",
+      "title": "碧水学园",
+      "alt": "阿洛娜单人主题插画",
+      "description": "fentian 博客定制的 AI 生成同人主题图",
+      "tags": [
+        "阿洛娜",
+        "横幅"
+      ],
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "id": "lesson-0",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-00.webp",
+      "title": "00 · 学习路线",
+      "alt": "星野单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "星野",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-1",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-01.webp",
+      "title": "01 · 张量形状",
+      "alt": "阿洛娜单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "阿洛娜",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-2",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-02.webp",
+      "title": "02 · 梯度下降",
+      "alt": "星野单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "星野",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-3",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-03.webp",
+      "title": "03 · Tokenizer 与 Embedding",
+      "alt": "阿洛娜单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "阿洛娜",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-4",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-04.webp",
+      "title": "04 · 因果注意力",
+      "alt": "星野单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "星野",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-5",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-05.webp",
+      "title": "05 · 微型 GPT",
+      "alt": "阿洛娜单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "阿洛娜",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-6",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-06.webp",
+      "title": "06 · KV Cache",
+      "alt": "星野单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "星野",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    },
+    {
+      "id": "lesson-7",
+      "src": "/sukift/assets/bluearchive/course-covers/lesson-07.webp",
+      "title": "07 · 动态缓存",
+      "alt": "阿洛娜单人技术笔记封面",
+      "description": "课程主题封面（AI 生成同人插画）",
+      "tags": [
+        "阿洛娜",
+        "课程封面"
+      ],
+      "width": 1200,
+      "height": 675
+    }
+  ]
+}

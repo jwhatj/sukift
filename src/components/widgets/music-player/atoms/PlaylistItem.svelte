@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { getAssetPath } from "../asset-path";
 	import Icon from "@iconify/svelte";
 
 	import type { Song } from "../types";
@@ -21,15 +22,6 @@
 		lazy = true,
 	}: Props = $props();
 
-	function getAssetPath(path: string): string {
-		if (path.startsWith("http://") || path.startsWith("https://")) {
-			return path;
-		}
-		if (path.startsWith("/")) {
-			return path;
-		}
-		return `/${path}`;
-	}
 </script>
 
 <div

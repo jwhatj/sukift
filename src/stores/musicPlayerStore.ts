@@ -1,3 +1,4 @@
+import { getAssetPath } from "@/components/widgets/music-player/asset-path";
 import Key from "@i18n/i18nKey";
 import { i18n } from "@i18n/translation";
 
@@ -31,18 +32,6 @@ export interface MusicPlayerState {
 	willAutoPlay: boolean;
 }
 
-function getAssetPath(path: string): string {
-	if (!path) {
-		return "";
-	}
-	if (path.startsWith("http://") || path.startsWith("https://")) {
-		return path;
-	}
-	if (path.startsWith("/")) {
-		return path;
-	}
-	return `/${path}`;
-}
 
 class MusicPlayerStore {
 	private audio: HTMLAudioElement | null = null;
